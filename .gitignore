@@ -1,0 +1,7 @@
+# build files
+build
+
+# IDEs' files
+.idea
+.vscode
+compile_commands.json
