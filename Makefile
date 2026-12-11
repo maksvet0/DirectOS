@@ -1,4 +1,4 @@
-.PHONY: setup compile
+.PHONY: setup compile clean
 
 setup:
 	mkdir build
